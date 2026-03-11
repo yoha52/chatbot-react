@@ -1,0 +1,21 @@
+.text-input {
+  flex-grow: 1;
+  padding: 10px 20px;
+  border-radius: 100px;
+  border: 3px black solid;
+}
+
+.send-button {
+  padding: 10px 20px;
+  border: 1px #828c97 solid;
+  border-radius: 100px;
+  background-color: #ff6507;
+  font-family: "JetBrains Mono", monospace;
+  margin-left: 10px;
+  user-select: none;
+}
+
+.chat-input-container {
+  display: flex;
+  margin-top: 10px;
+}

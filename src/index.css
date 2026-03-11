@@ -1,0 +1,17 @@
+    * {
+        box-sizing: border-box;
+        margin: 0px;
+
+    }
+
+    :root {
+        --primary-color: #ffffff;
+
+    }
+
+    body { 
+         font-family: "JetBrains Mono", monospace;
+        background-color: var(--primary-color);
+    }
+
+    
